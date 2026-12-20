@@ -1,0 +1,13 @@
+name = "Mining World"
+filename = "miningworld-1.21.1-1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZODdNTs0/versions/OYrK6jaC/miningworld-1.21.1-1.1.jar"
+hash-format = "sha512"
+hash = "68c7b367bff5feef2e16556c4d96558593af1ebf41ea8e763ff11e9dd5165fcc68804ff67d931ec22f97192f3a65432dbc25d23c37679e2ef11b954942dd740d"
+
+[update]
+[update.modrinth]
+mod-id = "ZODdNTs0"
+version = "OYrK6jaC"

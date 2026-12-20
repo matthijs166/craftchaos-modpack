@@ -1,0 +1,82 @@
+Alloyed
+AmbientSounds
+Amendments
+AppleSkin
+Async Logger
+AsyncParticles
+BadOptimizations
+Better Advancements
+Better Biome Reblend
+BlueMap
+BSL Shaders
+Carry On
+CC: Tweaked
+Chat Animation [Smooth Chat]
+Chat Heads
+Chunky
+Concurrent Chunk Management Engine (NeoForge)
+Configured Defaults
+Continuity
+Corpse
+Create
+Create Aeronautics
+Create Big Cannons
+Create Jetpack
+Create Nuclear
+Create Slice & Dice
+Create Smart Bounds
+Create: Avionics — ComputerCraft for Aeronautics
+Create: Bells & Whistles
+Create: Central Kitchen
+Create: Connected
+Create: Dragons Plus
+Create: Enchantment Industry
+Create: Factory
+Create: Flight Control
+Create: Framed
+Create: Northstar - Redux
+Create: Pattern Schematics
+Create: Power Loader
+CreativeCore
+CustomSkinLoader
+Delight Lib
+Distant Horizons
+Dynamic FPS
+Easy Anvils
+Elytras Disabled
+Embeddium
+Farmer's Delight
+Farmer's Delight x Create: Unbrekable Netherite Knife
+FerriteCore
+Forgified Fabric API
+Fruits Delight
+Fzzy Config
+Geckolib
+Hearth and Harvest
+Jade 🔍
+Just Enough Items (JEI)
+Kotlin for Forge
+KotlinLangForge
+MezzConfig
+Mining World
+ModernFix
+Moonlight Lib
+More Delight (for Farmer's Delight)
+Nedologin
+NeOculus
+No Chat Reports
+ObsidianUI
+Ocean's Delight
+Particle Rain
+Paxi
+Plan
+Puzzles Lib
+Ritchie's Projectile Library
+Rustic Delight
+RyoamicLights
+Sable
+Simple Voice Chat
+Sinytra Connector
+Sound Physics Remastered
+VeinMiner
+YUNG's API

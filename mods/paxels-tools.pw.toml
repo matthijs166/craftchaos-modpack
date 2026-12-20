@@ -1,0 +1,13 @@
+name = "Paxels"
+filename = "paxels-0.1.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/T0ZNSMix/versions/39e0vfXG/paxels-0.1.3-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "e6cd0a4f9a1cbf05241e16d62a996eb80d717df73c77af54fe6574f2380fedf686a803fe0ff3276263ff5488de61d91ab129e8e8beb1cfa44e40b3372a36a4ef"
+
+[update]
+[update.modrinth]
+mod-id = "T0ZNSMix"
+version = "39e0vfXG"

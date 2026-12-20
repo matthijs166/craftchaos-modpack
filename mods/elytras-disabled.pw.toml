@@ -1,0 +1,13 @@
+name = "Elytras Disabled"
+filename = "trivonoelytra-0.0.4-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MkCkKrdZ/versions/ETpB18Gm/trivonoelytra-0.0.4-1.21.jar"
+hash-format = "sha512"
+hash = "5610a3f97bcf2d5ba3452794bf6b504ccf7780d328a663bd9014360a69bf9b8340f3f021cfb1e5080a9455be94b67e14cba9b444d732057e4d6a359a00cb7b04"
+
+[update]
+[update.modrinth]
+mod-id = "MkCkKrdZ"
+version = "ETpB18Gm"

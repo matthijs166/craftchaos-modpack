@@ -1,0 +1,13 @@
+name = "Plan"
+filename = "plan_15_neoforge_1.21-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zau765PF/versions/7CYYbUn9/plan_15_neoforge_1.21-1.21.1.jar"
+hash-format = "sha512"
+hash = "ef1c11e519390971bd3f8ef2c1c6b7a04fe9ea2eb496ac013f1957d8a645140fba1f2498fbeceeb2d45ac13c63ea185ab1f0de39efd3b5ec52f7e1df8028b72b"
+
+[update]
+[update.modrinth]
+mod-id = "zau765PF"
+version = "7CYYbUn9"
