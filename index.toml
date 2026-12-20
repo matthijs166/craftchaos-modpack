@@ -253,11 +253,6 @@ hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
-file = "mods/customskinloader.pw.toml"
-hash = "5b08d4d22442cb4ff3b6b6027e8fbf5967d55ddfda249dd94319a0beb267f2f4"
-metafile = true
-
-[[files]]
 file = "mods/delight-lib.pw.toml"
 hash = "c4fb5bf78ad912a20ff50767f4e5cb64fd84f04d58db0c79bc728b643acc4038"
 metafile = true
