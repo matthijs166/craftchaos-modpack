@@ -378,11 +378,6 @@ hash = "005c7ef989909848c30483a601d29b582783a720e757a05ba6dea0491be859cc"
 metafile = true
 
 [[files]]
-file = "mods/neoculus.pw.toml"
-hash = "dcbf1db7e42ada5710cb150588551e95fc01ecda5ada55efce4168a702f17222"
-metafile = true
-
-[[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
 metafile = true

@@ -1,12 +1,12 @@
 name = "CraftChaos"
 author = "Matthijs Knigge"
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0e62daddcb9b283abb847329aaa34990979e2fd88154dff06d49b428935394f7"
+hash = "2edccb39d3a5873e00c3986d94c969688ae6172b417ac8b098f17d9a457a8f0d"
 
 [versions]
 minecraft = "1.21.1"
