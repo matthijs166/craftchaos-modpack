@@ -213,11 +213,6 @@ hash = "d1a7402cc94a8a857d380f68bb9a19d8981a2b3223068a53d9054e97232f4167"
 metafile = true
 
 [[files]]
-file = "mods/create-slice-and-dice-growth-accelerator.pw.toml"
-hash = "e8ac5b3df005be9f8cc55b31227976dca796addbe294a67504ef73728b0e91a5"
-metafile = true
-
-[[files]]
 file = "mods/create-smart-bounds.pw.toml"
 hash = "14eb7272af04fb3d4a3a5cd93455e245a40e438c9e7fb1b762c8bfda6d8b5576"
 metafile = true
