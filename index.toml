@@ -144,7 +144,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-avionics.pw.toml"
-hash = "fd81f1cbb5764f7192ec97ddd6c24104cfd986627be8b862641ce2df92bac232"
+hash = "98ea6b2e88a7bc88533a9743e3258f98f700dc25ff92059ad6127f78fd52cee2"
 metafile = true
 
 [[files]]
@@ -496,7 +496,3 @@ metafile = true
 file = "shaderpacks/bsl-shaders.pw.toml"
 hash = "15f1c95c6a4a73544631ac721fee5196a37ce7dce5e9c8830270139a802eb605"
 metafile = true
-
-[[files]]
-file = "test.txt"
-hash = "be8b061e6c6ab16d55ed5fcdd44cbdb95b51de49e3e88548e950173efc996d8c"

@@ -6,11 +6,11 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6b380b432cdc5665b24244064f223a430d28803a228773ab4f71c9ac8b5653ec"
+hash = "7dfd3d64803ad108cd38e230a4f0261dbe512e6c807d9f4c1d9edf8bf7f81116"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.265"
+neoforge = "21.1.268"
 
 [options]
 datapack-folder = "config/paxi/datapacks"
