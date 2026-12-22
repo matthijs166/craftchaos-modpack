@@ -79,7 +79,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "37d449b9ea4b8aff037b304f71d7a8a042126793427939e6d7a2ca67fd6119d7"
+hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
@@ -149,7 +149,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-avionics.pw.toml"
-hash = "98ea6b2e88a7bc88533a9743e3258f98f700dc25ff92059ad6127f78fd52cee2"
+hash = "ff65012d212ed62438981a6117d1aa65a34e4695d7d6d658be80bfef3f979869"
 metafile = true
 
 [[files]]
