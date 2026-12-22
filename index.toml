@@ -393,6 +393,10 @@ hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
 metafile = true
 
 [[files]]
+file = "mods/miningportal-1.0.0.jar"
+hash = "526dec27243256ecea7c4664c66713c919e0e8675cb3e5797cfe7095d1a9d7da"
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
